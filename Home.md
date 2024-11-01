@@ -14,6 +14,7 @@
 # 📂 아카이브
 - [✏️ 학습 정리](https://buttoned-package-f84.notion.site/12f856db8fa081cb899ac72c39ea3ed5?pvs=4)
 - [🧑🏻‍🌾 멘토링 일지](https://buttoned-package-f84.notion.site/12f856db8fa08170a101cc27b41dbffd?v=12f856db8fa081179d65000c5010ddeb&pvs=4)
+- [♟️ 팀 회고](https://buttoned-package-f84.notion.site/a7f44371ab0a47a59e0a9acc9d75957b?pvs=4)
 
 # 📅 주간 계획서
 - [🗓️ 1주차 주간 계획서](https://buttoned-package-f84.notion.site/1-12f856db8fa08154b1bbfb08bf1240a4?pvs=4)
