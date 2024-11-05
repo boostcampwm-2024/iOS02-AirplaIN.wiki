@@ -8,7 +8,7 @@
 - [☀️ 데일리 스크럼](https://buttoned-package-f84.notion.site/12f856db8fa081d8b657da5476d6175f?v=12f856db8fa0813fa35c000c98721480&pvs=4)
 
 # 🗺️ 기획
-- [📋 백로그](https://buttoned-package-f84.notion.site/12f856db8fa08117b848dc3ba0b8019b?pvs=4)
+- [📋 백로그](https://github.com/orgs/boostcampwm-2024/projects/209/views/1?sliceBy%5Bvalue%5D=%EB%8D%B0%EC%9D%B4%ED%84%B0+%EC%86%A1%EC%88%98%EC%8B%A0+%EB%AA%A8%EB%93%88+%EA%B5%AC%ED%98%84)
 - [🎨 디자인](https://www.figma.com/design/VWjVZaFHNeyVsxVQ3G8uQ8/iOS02?m=auto&t=v5seIcU2Ld5PwNkl-6)
 
 # 📂 아카이브
