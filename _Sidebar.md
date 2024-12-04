@@ -12,13 +12,8 @@
 - [🎨 디자인](https://www.figma.com/design/VWjVZaFHNeyVsxVQ3G8uQ8/iOS02?m=auto&t=v5seIcU2Ld5PwNkl-6)
 
 # 📂 아카이브
-- [✏️ 학습 정리](https://buttoned-package-f84.notion.site/12f856db8fa081cb899ac72c39ea3ed5?pvs=4)
 - [🧑🏻‍🌾 멘토링 일지](https://buttoned-package-f84.notion.site/12f856db8fa08170a101cc27b41dbffd?v=12f856db8fa081179d65000c5010ddeb&pvs=4)
+- [♟️ 팀 회고](https://buttoned-package-f84.notion.site/a7f44371ab0a47a59e0a9acc9d75957b?pvs=4)
 
-# 📅 주간 계획서
-- [🗓️ 1주차 주간 계획서](https://buttoned-package-f84.notion.site/1-12f856db8fa08154b1bbfb08bf1240a4?pvs=4)
-- [🗓️ 2주차 주간 계획서](https://buttoned-package-f84.notion.site/2-12f856db8fa0813ebd48ca98be0234cb?pvs=4)
-- [🗓️ 3주차 주간 계획서](https://buttoned-package-f84.notion.site/3-12f856db8fa0815596a1fb0b9e0513dc?pvs=4)
-- [🗓️ 4주차 주간 계획서](https://buttoned-package-f84.notion.site/4-12f856db8fa081edb7c2ead6ceef4a4a?pvs=4)
-- [🗓️ 5주차 주간 계획서](https://buttoned-package-f84.notion.site/5-12f856db8fa08151be61e30db48c04e0?pvs=4)
-- [🗓️ 6주차 주간 계획서](https://buttoned-package-f84.notion.site/6-12f856db8fa08102a611d73df523bb4e?pvs=4)
+# 📚 파일럿츠 도서관
+- [📜 문서](https://buttoned-package-f84.notion.site/151856db8fa0804ab65ee9a39dd52a76?v=e3ff734c038141a384777fa17ba580e2&pvs=4)
